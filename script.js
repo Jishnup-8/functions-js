@@ -42,7 +42,7 @@
 // }); 
 // });
 // });
-//change the string  array into uppercase array
+change the string  array into uppercase array
 let arr=['a','b','c']
 let uppercase=arr.map((item) =>  )
 
